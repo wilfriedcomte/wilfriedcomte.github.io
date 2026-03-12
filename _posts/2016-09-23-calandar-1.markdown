@@ -1,5 +1,5 @@
 ---
-layout: default
+layout: post
 title: Queen's Sailing Calendar
 permalink: /calendar/
 type: info

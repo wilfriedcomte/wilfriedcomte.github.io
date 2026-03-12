@@ -1,5 +1,5 @@
 ---
-layout: default
+layout: post
 img: ipad.png
 category: Services
 title: Pick of the day / Photo du jour:<br>Special Thanks

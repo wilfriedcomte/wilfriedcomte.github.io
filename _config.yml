@@ -4,33 +4,38 @@
 
 url: https://wilfriedcomte.github.io
 title: Thinging
-email: wilfried.comteàgmail.com
+email: wilfried.comte@gmail.com
 author: Wilfried COMTE
-description: > # "Write an awesome description for your new site here. 
-  You can edit this line in _config.yml. It will appear in your document 
-  head meta (for Google search results) and in your feed.xml site 
-  description.
-copyright: 'Copyright &copy; 2015 Your Name. All Rights Reserved.'
-credits: 'Credits: Landing Page is a free to use, open source Bootstrap theme created by <a href="http://startbootstrap.com/">Start Bootstrap</a>.'
+description: >
+  Réflexion, idées — partager.
 
 # ----------------------- #
 #    Jekyll & Plugins     #
 # ----------------------- #
 
-# Build settings
+theme: minima
 markdown: kramdown
 permalink: pretty
+
+plugins:
+  - jekyll-feed
+  - jekyll-seo-tag
+
+# ----------------------- #
+#   Minima Theme Settings #
+# ----------------------- #
+
+minima:
+  skin: classic
 
 # ----------------------- #
 #   3rd Party Settings    #
 # ----------------------- #
 
-social:
-  - title: twitter
-    url: https://twitter.com/lamouchedebilou
-  - title: github
-    url: https://github.com/wilfriedcomte
-  - title: linkedin
-    url: https://fr.linkedin.com/in/wilfried-comte-b201084
-  - title: viadeo
-    url: http://fr.viadeo.com/fr/profile/wilfried.comte
+header_pages:
+  - calandar.md
+
+social_links:
+  - { platform: twitter,  user_url: "https://twitter.com/lamouchedebilou" }
+  - { platform: github,   user_url: "https://github.com/wilfriedcomte" }
+  - { platform: linkedin, user_url: "https://fr.linkedin.com/in/wilfried-comte-b201084" }
